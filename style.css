@@ -135,6 +135,7 @@ h3 { font-size: var(--t-md); line-height: 1.3; letter-spacing: -0.01em; font-wei
 .plan .btn, .plan .status { margin-top: auto; }
 .plan .btn { align-self: flex-start; }
 .status { color: var(--muted); }
+.plan .btn + .buy-note { margin-top: var(--s1); font-size: var(--t-sm); }
 .pricing-note { margin-top: var(--s3); }
 
 /* faq */
